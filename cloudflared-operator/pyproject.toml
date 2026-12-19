@@ -15,8 +15,8 @@ classifiers = [
 ]
 dependencies = [
   "cosl==1.12.1",
-  "opentelemetry-api==1.46.1",
-  "ops==3.10.1",
+  "opentelemetry-api==1.46.2",
+  "ops==3.11.0",
   "pydantic==2.14.4",
 ]
 
@@ -50,7 +50,7 @@ static = [
   "bandit[toml]",
 ]
 integration = [
-  "jubilant==1.15.0",
+  "jubilant==1.16.0",
   "opcli",
   "pytest",
   "requests",
