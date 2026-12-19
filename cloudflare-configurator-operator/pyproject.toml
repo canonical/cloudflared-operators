@@ -14,7 +14,7 @@ classifiers = [
   "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
-  "ops==3.10.1",
+  "ops==3.11.0",
   "pydantic==2.14.4",
 ]
 
@@ -48,7 +48,7 @@ static = [
   "bandit[toml]",
 ]
 integration = [
-  "jubilant==1.15.0",
+  "jubilant==1.16.0",
   "opcli",
   "pytest",
 ]
